@@ -1,5 +1,20 @@
 # ⌨️ UltiTools-Command 🛠️
 
+> [!WARNING]
+> **This library is no longer maintained.** Version 1.0.2 is the last release: no further versions or fixes are
+> planned, and issues are not handled. Please do not use it in new projects.
+>
+> For new plugins on current Paper, use the command support built into
+> [UltiTools-API](https://github.com/UltiKits/UltiTools-Reborn). A regular `JavaPlugin` can use it too; see the
+> [external plugin guide](https://dev.ultikits.com/guide/advanced/external-plugin-api). It is not a drop-in
+> replacement: it has its own classes, targets the latest Paper version only, and must be installed on the server.
+> Published versions stay available on Maven Central.
+>
+> **本库已停止维护。** 1.0.2 是最后一个版本，不再发布新版本或修复，也不再处理 issue，请不要在新项目中使用。
+> 面向当前 Paper 的新插件，请改用 UltiTools-API 自带的命令功能，普通 `JavaPlugin` 也可以使用，见
+> [外部插件指南](https://dev.ultikits.com/zh/guide/advanced/external-plugin-api)。它不能直接替换本库：类不同，只支持最新的
+> Paper 版本，并且需要安装在服务器上。已发布的版本仍可从 Maven Central 下载。
+
 [![Maven Central](https://img.shields.io/maven-central/v/com.ultikits.lib/UltiKits-Command?label=Maven%20Central)](https://search.maven.org/artifact/com.ultikits.lib/UltiKits-Command)
 [![GitHub](https://img.shields.io/github/license/UltiKits/UltiKits-Command)](https://github.com/UltiKits/UltiKits-Command?tab=MIT-1-ov-file#readme)
 [![GitHub](https://img.shields.io/github/issues/UltiKits/UltiKits-Command)](https://github.com/UltiKits/UltiKits-Command/issues)
